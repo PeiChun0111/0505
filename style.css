@@ -1,0 +1,22 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+#video {
+    border-radius: 8px;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.btn {
+    min-width: 100px;
+}
+
+.alert {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
